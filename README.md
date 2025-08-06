@@ -26,6 +26,8 @@ Synthetic dataset generated using NumPy with random entries for:
 Date (daily range)
 
 Region (North, South, East, West)
+<img width="1490" height="775" alt="image" src="https://github.com/user-attachments/assets/42675bb8-d607-490f-bde8-9fba9468be33" />
+
 
 Category (Electronics, Clothing, Furniture, Grocery)
 
